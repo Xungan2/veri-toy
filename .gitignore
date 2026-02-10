@@ -1,0 +1,6 @@
+Cargo.lock
+target/
+.verus-log/
+.vscode/settings.json
+lib.*
+.verus-solver-log/

@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "my-test-toy",
+]
+exclude = [
+    "xtask",
+    "tools/verus",
+    "tools/verus-analyzer",
+]
+resolver = "2"
